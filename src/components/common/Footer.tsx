@@ -34,7 +34,7 @@ export default function Footer() {
 
         <div>
           <h4 className="font-semibold mb-4">Services</h4>
-          <ul className="space-y-2 text-gray-400">
+          <ul className="space-y-2 text-black-400">
             <li>Weddings</li>
             <li>Portraits</li>
             <li>Events</li>
@@ -50,12 +50,7 @@ export default function Footer() {
             Phone: (555) 123-4567
           </p>
           <div className="flex gap-4">
-            <a href="#" className="text-gray-400 hover:text-white transition">
-              Facebook
-            </a>
-            <a href="#" className="text-gray-400 hover:text-white transition">
-              Instagram
-            </a>
+            <span className="text-gray-400">Social links coming soon</span>
           </div>
         </div>
       </div>

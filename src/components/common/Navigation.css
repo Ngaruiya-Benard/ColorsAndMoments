@@ -1,8 +1,11 @@
 .ext-nav-bar:hover {
-    color: #2563eb; /* blue-600 */
-    transition: color 0.15s ease-in-out;
+    color: var(--accent);
 }
 
 .ext-nav-bar {
-    color: black;
+    color: var(--foreground);
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: color 0.15s ease-in-out;
 }

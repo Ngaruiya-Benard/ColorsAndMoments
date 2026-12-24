@@ -42,7 +42,7 @@ export default function Blog() {
           {posts.map((post) => (
             <article
               key={post.id}
-              className="pb-8 border-b border-gray-200 hover:bg-gray-50 -mx-4 px-4 py-4 rounded transition cursor-pointer"
+              className="pb-8 border-b border-gray-200 -mx-4 px-4 py-4 rounded"
             >
               <h2 className="text-2xl font-bold mb-2 text-gray-900">
                 {post.title}
@@ -52,12 +52,7 @@ export default function Blog() {
                 <span>by {post.author}</span>
               </div>
               <p className="text-gray-700 text-lg mb-4">{post.excerpt}</p>
-              <a
-                href="#"
-                className="text-blue-600 font-semibold hover:text-blue-700 transition"
-              >
-                Read More →
-              </a>
+              <span className="text-gray-600">Full article coming soon</span>
             </article>
           ))}
         </div>

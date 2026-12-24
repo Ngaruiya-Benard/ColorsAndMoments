@@ -1,26 +1,139 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f6f3f1;
+  --surface: #fdfcfb;
+  --foreground: #7d756f;
+  --accent: #81736c;
+  --accent-hover: #685b54;
+  --border: #e4dfdc;
+  --font-body-family: "Helvetica Neue", "Liberation Sans", Arial, sans-serif;
+  --font-display-family: "Bodoni MT", Didot, "Bitstream Charter", Georgia, serif;
+  --font-editorial-family: "Sorts Mill Goudy", "Bitstream Charter", "Palatino Linotype", "Book Antiqua", Georgia, serif;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-white: var(--surface);
+  --color-gray-50: #faf8f6;
+  --color-gray-100: #f0ece9;
+  --color-gray-200: var(--border);
+  --color-gray-300: #d1c9c4;
+  --color-gray-400: #a29690;
+  --color-gray-500: #8e837d;
+  --color-gray-600: #7d756f;
+  --color-gray-700: #655e59;
+  --color-gray-800: #4e4844;
+  --color-gray-900: #383330;
+  --color-slate-800: #625752;
+  --color-slate-900: #4b423e;
+  --color-blue-600: var(--accent);
+  --color-blue-700: var(--accent-hover);
+  --color-yellow-400: #b9a17f;
+  --font-sans: var(--font-body-family);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+h1 {
+  font-family: var(--font-display-family);
+}
+
+h2,
+h3,
+h4 {
+  font-family: var(--font-editorial-family);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 400;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body-family);
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #eee8e4 0%, #fdfcfb 68%, #e9e2de 100%);
+  color: #5e5651;
+}
+
+.hero-preview {
+  width: 100%;
+  display: grid;
+  grid-auto-rows: clamp(7rem, 12vw, 10rem);
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+}
+
+.hero-preview-row {
+  position: relative;
+  min-height: 0;
+}
+
+.hero-preview-track {
+  display: flex;
+  width: max-content;
+  height: 100%;
+  animation: hero-preview-scroll 90s linear infinite;
+  transition: scale 0.3s ease;
+}
+
+.hero-preview-row:hover .hero-preview-track {
+  scale: 1.025;
+}
+
+.hero-preview-group {
+  display: flex;
+  gap: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+.hero-preview-photo {
+  position: relative;
+  width: max(11rem, 20vw);
+  overflow: hidden;
+  border-radius: 0.5rem;
+  opacity: 0.18;
+}
+
+.hero-preview-label {
+  position: absolute;
+  z-index: 1;
+  top: 0.75rem;
+  left: 1rem;
+  color: #5e5651;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hero-content {
+  max-width: 52rem;
+  padding: 5rem 1rem 3rem;
+}
+
+@keyframes hero-preview-scroll {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-preview-track {
+    animation: none;
+    transition: none;
+  }
+
+  .hero-preview-row:hover .hero-preview-track {
+    scale: 1;
+  }
 }

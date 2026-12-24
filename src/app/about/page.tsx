@@ -23,10 +23,10 @@ export default function About() {
   return (
     <main className="min-h-screen bg-white">
       {/* About Hero */}
-      <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white py-20 px-4 md:px-8">
+      <section className="hero-section py-20 px-4 md:px-8">
         <div className="max-w-4xl mx-auto text-center">
           <h1 className="text-4xl font-bold mb-6">About Our Studio</h1>
-          <p className="text-xl text-gray-300">
+          <p className="text-xl text-gray-600">
             We're passionate about capturing the moments that matter most to you.
           </p>
         </div>
