@@ -9,7 +9,7 @@ export default function Navigation() {
   return (
     <nav className="sticky top-0 z-50 bg-white shadow-md">
       <div className="max-w-7xl mx-auto px-4 md:px-8 py-4 flex justify-between items-center">
-        <Link href="/" className="text-2xl font-bold text-slate-900">
+        <Link href="/" className="text-2xl font-bold text-slate-900" onClick={() => setIsOpen(false)}>
           PhotoStudio
         </Link>
 
@@ -40,8 +40,12 @@ export default function Navigation() {
 
         {/* Mobile Menu Button */}
         <button
+          type="button"
           className="md:hidden"
-          onClick={() => setIsOpen(!isOpen)}
+          aria-label="Toggle navigation menu"
+          aria-expanded={isOpen}
+          aria-controls="mobile-navigation"
+          onClick={() => setIsOpen((open) => !open)}
         >
           <svg
             className="w-6 h-6"
@@ -61,23 +65,23 @@ export default function Navigation() {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden bg-gray-50 border-t">
-          <Link href="/" className="block px-4 py-2 hover:bg-gray-100">
+        <div id="mobile-navigation" className="md:hidden bg-gray-50 border-t">
+          <Link href="/" className="block px-4 py-2 hover:bg-gray-100" onClick={() => setIsOpen(false)}>
             Home
           </Link>
-          <Link href="/portfolio" className="block px-4 py-2 hover:bg-gray-100">
+          <Link href="/portfolio" className="block px-4 py-2 hover:bg-gray-100" onClick={() => setIsOpen(false)}>
             Portfolio
           </Link>
-          <Link href="/about" className="block px-4 py-2 hover:bg-gray-100">
+          <Link href="/about" className="block px-4 py-2 hover:bg-gray-100" onClick={() => setIsOpen(false)}>
             About
           </Link>
-          <Link href="/testimonials" className="block px-4 py-2 hover:bg-gray-100">
+          <Link href="/testimonials" className="block px-4 py-2 hover:bg-gray-100" onClick={() => setIsOpen(false)}>
             Testimonials
           </Link>
-          <Link href="/blog" className="block px-4 py-2 hover:bg-gray-100">
+          <Link href="/blog" className="block px-4 py-2 hover:bg-gray-100" onClick={() => setIsOpen(false)}>
             Blog
           </Link>
-          <Link href="/booking" className="block px-4 py-2 hover:bg-gray-100">
+          <Link href="/booking" className="block px-4 py-2 hover:bg-gray-100" onClick={() => setIsOpen(false)}>
             Book Now
           </Link>
         </div>

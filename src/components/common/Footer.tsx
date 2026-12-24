@@ -50,12 +50,7 @@ export default function Footer() {
             Phone: (555) 123-4567
           </p>
           <div className="flex gap-4">
-            <a href="#" className="text-gray-400 hover:text-white transition">
-              Facebook
-            </a>
-            <a href="#" className="text-gray-400 hover:text-white transition">
-              Instagram
-            </a>
+            <span className="text-gray-400">Social links coming soon</span>
           </div>
         </div>
       </div>
