@@ -27,9 +27,6 @@ export default function Navigation() {
           <Link href="/testimonials" className="ext-nav-bar">
             Testimonials
           </Link>
-          <Link href="/blog" className="ext-nav-bar">
-            Blog
-          </Link>
           <Link
             href="/booking"
             className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition"
@@ -77,9 +74,6 @@ export default function Navigation() {
           </Link>
           <Link href="/testimonials" className="block px-4 py-2 hover:bg-gray-100" onClick={() => setIsOpen(false)}>
             Testimonials
-          </Link>
-          <Link href="/blog" className="block px-4 py-2 hover:bg-gray-100" onClick={() => setIsOpen(false)}>
-            Blog
           </Link>
           <Link href="/booking" className="block px-4 py-2 hover:bg-gray-100" onClick={() => setIsOpen(false)}>
             Book Now
